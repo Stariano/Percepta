@@ -1,0 +1,82 @@
+# ---- OS / Editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+.direnv/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.mypy_cache/
+.pytype/
+.ruff_cache/
+.pytest_cache/
+.hypothesis/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual envs / env files
+.venv/
+venv/
+ENV/
+env/
+.conda/
+.env
+.env.*
+*.env
+
+# ---- Node / JS (future-proof) ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- App data & traces ----
+# Daily JSONL traces and metrics produced by the extension/server
+data/traces/
+
+# Mind2Web datasets (raw + converted outputs)
+data/mind2web/raw/
+data/mind2web/converted/
+
+# Temporary trace artifacts and renders
+tmp_trace.json
+tools/tmp_trace.json
+**/tmp_trace.run*.png
+
+# ---- Logs / DBs / temp ----
+*.log
+*.pid
+*.sqlite
+*.sqlite3
+*.db
+tmp/
+.cache/
+
+# ---- Certificates / keys (sensitive) ----
+*.pem
+*.key
+*.crt
+*.cert
+*.p12
+*.pfx
+*.csr
+*.der
+*.jks
+key.pem
+*.crx
+

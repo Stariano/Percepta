@@ -1,0 +1,14 @@
+<!doctype html>
+<html>
+  <body style="min-width:300px;font-family:sans-serif;padding:10px">
+    <h3>UI Agent</h3>
+    <input id="instruction" placeholder="e.g., Add a todo: Buy milk" style="width:100%"/>
+    <button id="run">Run</button>
+    <hr/>
+    <div style="margin:6px 0;font-weight:bold">Replay Plan JSON</div>
+    <textarea id="replay_json" placeholder='{"plan":[{"type":"CLICK","selector":"#btn"}]}' style="width:100%;height:100px"></textarea>
+    <button id="replay">Replay</button>
+    <pre id="log" style="white-space:pre-wrap;font-size:12px"></pre>
+    <script src="popup.js"></script>
+  </body>
+</html>

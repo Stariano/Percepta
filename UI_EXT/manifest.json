@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "UI Agent (FIRST EDITION)",
+  "version": "0.1.0",
+  "description": "Observe → plan → act on a single site (no ML).",
+  "permissions": ["activeTab", "scripting", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "action": { "default_popup": "popup.html" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://todomvc.com/examples/react/dist/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+
